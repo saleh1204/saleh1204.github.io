@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2026_emucsd
 excerpt: ''
 date: 2026-05-26
-venue: '2026 IEEE International Parallel and Distributed Processing Symposium (IPDPS)'
+venue: '2026 IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW)'
 paperurl: 'https://doi.org/10.1109/IPDPSW71298.2026.00159'
 citation: 'S. AlSaleh, W. U. Zaman and M. T. Kandemir, "EmuCSD: A Scalable Framework For Emulating Computational Storage Devices," 2026 IEEE International Parallel and Distributed Processing Symposium Workshops (IPDPSW), New Orleans, LA, USA, 2026, pp. 935-943, doi: 10.1109/IPDPSW71298.2026.00159'
 ---
